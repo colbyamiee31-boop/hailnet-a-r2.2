@@ -10,7 +10,7 @@ Pengyang Zhang is the sole human author of the original scientific implementatio
 
 ## Associated manuscript
 
-Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. Main manuscript DRAFT07-R4 with Supporting Information DRAFT03. The manuscript DOI has not yet been assigned.
+Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. Main manuscript DRAFT07-R8 with Supporting Information DRAFT05. The manuscript DOI has not yet been assigned.
 
 ## Original experimental dataset
 
