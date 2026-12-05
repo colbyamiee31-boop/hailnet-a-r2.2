@@ -1,13 +1,13 @@
 {
   "paper_title": "Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study",
   "main": {
-    "version": "DRAFT07-R4",
-    "filename": "HailNetA_R2_2_Main_Manuscript_SCHM_DRAFT07-R4_FINAL_COMPLIANCE.docx",
-    "sha256": "e737526cfef9bbdb3abdeba36be8b784b3c8406e3d8d0ed027beaf6349b3569e"
+    "version": "DRAFT07-R8",
+    "filename": "HailNetA_R2_2_Main_Manuscript_DRAFT07-R8_Final_Consistency_Revision.docx",
+    "sha256": "804608d58eaf0a729bdca470b06eff6c332a60e8afcdea580b6fba0f2545ec6e"
   },
   "supporting_information": {
-    "version": "DRAFT03",
-    "filename": "HailNetA_R2_2_Supporting_Information_SCHM_DRAFT03_REVIEWED.docx",
-    "sha256": "ebeb69b614ac0c3feb3c89759ea0ea3393d5578052c0758893da77c7ce4624d9"
+    "version": "DRAFT05",
+    "filename": "HailNetA_R2_2_Supporting_Information_DRAFT05_Reference_Synchronisation.docx",
+    "sha256": "47f63e5e93b9b8197e44439990389d696a975ff96082297f46bf23a53a9dd8aa"
   }
 }
