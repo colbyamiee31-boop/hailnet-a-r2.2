@@ -113,7 +113,7 @@ Download the experimental archive from the official dataset. The [provenance gui
 
 ## Citation
 
-Scientific analysis code: **Pengyang Zhang**, *HailNet-A\* R2.2: Target-level force identifiability and interval inversion*, version 1.4.0-rc.5 (release candidate). Use [CITATION.cff](CITATION.cff) for software citation.
+Scientific analysis code: **Pengyang Zhang**, *HailNet-A\* R2.2: Target-level force identifiability and interval inversion*, version 1.4.0 (formal release in draft). Pengyang Zhang’s author-provided ORCID is [0000-0001-9451-8764](https://orcid.org/0000-0001-9451-8764). Use [CITATION.cff](CITATION.cff) for software citation.
 
 Associated manuscript: Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. This candidate corresponds to main manuscript DRAFT07-R4 and Supporting Information DRAFT03. See [Citation](docs/CITATION.md) for the distinction between software, manuscript and original-data citations.
 
@@ -122,3 +122,5 @@ Associated manuscript: Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate m
 The three scientific programs and four necessary supporting programs enumerated in [LICENSE](LICENSE) are available under the **MIT License**, as approved by the project author. Pengyang Zhang is the sole human author of the original scientific analysis code; supporting-tool contributions and AI-assisted preparation are described separately in [AUTHORS.md](AUTHORS.md).
 
 The 16 core result files and two result-table maps have a separate **CC BY-SA 4.0** [data notice](LICENSES/DATA_LICENSE_NOTICE.md), preserving the UCLouvain V2 dataset attribution, DOI and documented transformations. MIT is not applied to these data files, and CC BY-SA is not applied to the source code by that notice.
+
+Zenodo automatic archiving metadata are supplied in [`.zenodo.json`](.zenodo.json), using the final manuscript creator order and affiliations. That archive creator list is separate from original scientific-code authorship. The release remains a draft pending final approval; no paper or software DOI is asserted before assignment.

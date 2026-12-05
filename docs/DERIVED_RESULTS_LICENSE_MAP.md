@@ -27,6 +27,6 @@ The [JSON map](DERIVED_RESULTS_LICENSE_MAP.json) gives every file's SHA-256, exa
 
 Every listed file is distributed under CC BY-SA 4.0 for the licensable research material and computational contributions it contains. The original source is Feron, Bertholet and Latteur (2022), Open Data @ UCLouvain, V2, DOI [10.14428/DVN/CDLVFV](https://doi.org/10.14428/DVN/CDLVFV), also under CC BY-SA 4.0. Preserve this attribution and the documented transformation history. See the [data notice](../LICENSES/DATA_LICENSE_NOTICE.md) and [full legal text](../LICENSES/CC-BY-SA-4.0.txt).
 
-The three original scientific-code files retain their scoped MIT terms. CC BY-SA is not applied to source code by this data notice. Numerical facts or other elements outside copyright remain unaffected by the notice.
+The seven source programs enumerated in the root LICENSE retain their scoped MIT terms. CC BY-SA is not applied to source code by this data notice. Numerical facts or other elements outside copyright remain unaffected by the notice.
 
 Historical producer names in this map describe the original processing lineage. The reference-table export and held-out row-copy utilities are internal-only in the frozen rc.4 scope; their archived numerical outputs remain unchanged. Current calculation dependencies are enumerated in PUBLIC_SCOPE.md.

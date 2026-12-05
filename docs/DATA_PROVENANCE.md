@@ -18,4 +18,4 @@ The [derived-result map](DERIVED_RESULTS_LICENSE_MAP.md) and its [JSON counterpa
 
 Preserve the dataset citation, source/license links and the indication that HailNet-A R2.2 performed the documented calculations and transformations. Indicate subsequent changes when redistributing adapted material under the applicable license terms. No endorsement by the original dataset creators or UCLouvain is implied. Uncopyrightable facts and statutory exceptions remain unaffected.
 
-The result license does not apply to source code. The scientific-code MIT license remains limited to its three named files; necessary auxiliary tools have a separate contribution/license proposal. In rc.3, the inherited scientific outputs and source files retain their original bytes; changes are documentary only.
+The result license does not apply to source code. The root MIT license covers the seven named scientific and necessary supporting programs. The 18 enumerated result materials retain their separate CC BY-SA 4.0 scope. This v1.4.0 documentation/metadata revision preserves the scientific outputs, program sources and configuration byte for byte.

@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: "Please cite this software when using its scientific analysis implementation."
 type: software
 title: "HailNet-A* R2.2: Target-level force identifiability and interval inversion"
-version: "1.4.0-rc.5"
+version: "1.4.0"
 authors:
   - family-names: Zhang
     given-names: Pengyang
+    orcid: "https://orcid.org/0000-0001-9451-8764"
+    affiliation: "College of Horticulture and Forestry, Tarim University, Alar 843300, Xinjiang, China; Xinjiang Production and Construction Corps Key Laboratory of Facility Agriculture, Tarim University, Alar 843300, Xinjiang, China"
 abstract: >-
   Scientific implementation and archived results for target-level member-force
   identifiability and interval inversion in a six-node tensegrity simplex,

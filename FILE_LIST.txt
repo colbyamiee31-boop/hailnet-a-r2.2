@@ -1,4 +1,5 @@
 .gitignore
+.zenodo.json
 AUTHORS.md
 CITATION.cff
 FILE_LIST.txt

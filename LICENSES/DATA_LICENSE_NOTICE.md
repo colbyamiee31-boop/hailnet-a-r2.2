@@ -14,7 +14,7 @@ License URI: https://creativecommons.org/licenses/by-sa/4.0/ . The unmodified [f
 
 The HailNet-A R2.2 study reconstructed measured geometry, assembled equilibrium and multistate observation systems, computed SVD rank/null-space target diagnostics, solved member-force LP projections, recorded constructive-witness diagnostics and compared held-out force increments. It also evaluated the recorded sensor-scale scenario and conditional guide-action budgets. Workbook Result_Forces values used in comparison columns were transformed into increments relative to each sequence's reference; geometry direction coefficients and working-scale records are processed inputs/diagnostics rather than raw experimental tables. The direct 88-row view, 24-row reference mapping and threshold counts reorganize or summarize archived outputs.
 
-Scientific implementation is credited to **Pengyang Zhang**. The associated manuscript is by **Pengyang Zhang, Shunli Wang and Juan Zhang**, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. These computational transformations belong to that study and are not attributed to the original dataset creators. In this rc.3 candidate, all inherited numerical result bytes are unchanged; only provenance, attribution and licensing documentation is updated.
+Scientific implementation is credited to **Pengyang Zhang**. The associated manuscript is by **Pengyang Zhang, Shunli Wang and Juan Zhang**, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. These computational transformations belong to that study and are not attributed to the original dataset creators. The v1.4.0 release-preparation revision preserves all inherited numerical result bytes; its changes are limited to documentation and metadata.
 
 ## Reuse
 
@@ -22,4 +22,4 @@ When sharing the licensed research materials, preserve the original dataset cita
 
 ## Separation from software
 
-The root MIT license applies only to its three named scientific source files. It does not apply to these results. This CC BY-SA notice does not license scientific code, auxiliary tools, configuration files or unrelated documentation. The auxiliary-tool notice is separate.
+The root MIT license applies only to its seven named scientific and necessary supporting source programs. It does not apply to these results. This CC BY-SA notice does not license scientific code, auxiliary tools, configuration files or unrelated documentation. The auxiliary-tool notice is separate.

@@ -1,4 +1,4 @@
-# Frozen public scope — 1.4.0-rc.5
+# Frozen public scope — v1.4.0
 
 The public candidate contains the three original scientific implementation files, their necessary output-protection dependency, and the calculation entries/dependencies for the conditional guide budget (Main Table 4) and threshold statistics (SI Table S6). It retains the confirmed 16 core output files and two result-table maps under the existing CC BY-SA 4.0 plan.
 
@@ -18,3 +18,5 @@ The scientific baseline entry itself generates the 48-state diagnostics, 44 witn
 The excluded reference-table exporter and held-out extractor only reformat existing numerical evidence. Their frozen table/view outputs remain available. Provenance registers may still name these historical producers; such references describe processing history and do not mean the excluded program is shipped or required by the retained calculations.
 
 The three original scientific files and four retained supporting programs are all covered by the author-approved seven-file MIT grant. The enumerated result files retain their confirmed CC BY-SA 4.0 notices and source/transformation mapping. The four previously excluded tools remain internal-only.
+
+This release-preparation revision changes only documentation and metadata. The seven Python files, the 18 enumerated result materials and the frozen configuration are unchanged from the verified scientific snapshot at `6df6247f3a0c727d24b7572671978d9aeb79f133`. Adding `.zenodo.json` changes the repository file count, not the scientific scope.

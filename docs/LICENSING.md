@@ -13,3 +13,7 @@ The [root LICENSE](../LICENSE) lists exactly seven source files. It does not gra
 The confirmed [data notice](../LICENSES/DATA_LICENSE_NOTICE.md), [CC BY-SA 4.0 legal text](../LICENSES/CC-BY-SA-4.0.txt) and [source/transformation map](DERIVED_RESULTS_LICENSE_MAP.md) remain unchanged. The original source is Feron, Bertholet and Latteur (2022), Open Data @ UCLouvain, V2, https://doi.org/10.14428/DVN/CDLVFV. The data notice does not apply CC BY-SA to scientific or supporting source code.
 
 The four optional copying, launch and package-verification utilities excluded in rc.4 remain outside the public candidate. The public file boundary is fixed in [PUBLIC_SCOPE.md](PUBLIC_SCOPE.md).
+
+## Automatic archive metadata
+
+The `.zenodo.json` software-license field is `mit`, identifying the seven enumerated source programs. Its description and notes explicitly retain CC BY-SA 4.0 for the 18 result materials and do not extend MIT to them. Original experimental workbooks remain external. The archive creator list follows the final manuscript; `CITATION.cff` separately credits the original scientific implementation. No DOI or publication date is entered before assignment/publication.
