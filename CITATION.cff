@@ -3,6 +3,9 @@ message: "Please cite this software when using its scientific analysis implement
 type: software
 title: "HailNet-A* R2.2: Target-level force identifiability and interval inversion"
 version: "1.4.0"
+doi: "10.5281/zenodo.24860983"
+date-released: "2026-12-05"
+url: "https://doi.org/10.5281/zenodo.24860983"
 authors:
   - family-names: Zhang
     given-names: Pengyang
