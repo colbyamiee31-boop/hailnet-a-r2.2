@@ -115,7 +115,7 @@ Download the experimental archive from the official dataset. The [provenance gui
 
 Scientific analysis code: **Pengyang Zhang**, *HailNet-A\* R2.2: Target-level force identifiability and interval inversion*, version 1.4.0, released on 5 December 2026 and archived on Zenodo. Cite the versioned record using [doi:10.5281/zenodo.24860983](https://doi.org/10.5281/zenodo.24860983); the [Concept DOI](https://doi.org/10.5281/zenodo.24860982) resolves to the evolving record. Pengyang Zhang’s author-provided ORCID is [0000-0001-9451-8764](https://orcid.org/0000-0001-9451-8764). Use [CITATION.cff](CITATION.cff) for software citation.
 
-Associated manuscript: Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. This candidate corresponds to main manuscript DRAFT07-R4 and Supporting Information DRAFT03. See [Citation](docs/CITATION.md) for the distinction between software, manuscript and original-data citations.
+Associated manuscript: Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. The current manuscript candidate corresponds to main manuscript DRAFT07-R8 and Supporting Information DRAFT05. The associated manuscript has not yet been assigned a DOI. See [Citation](docs/CITATION.md) for the distinction between software, manuscript and original-data citations.
 
 ## License and Attribution
 
