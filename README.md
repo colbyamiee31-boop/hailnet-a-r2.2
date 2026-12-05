@@ -113,7 +113,7 @@ Download the experimental archive from the official dataset. The [provenance gui
 
 ## Citation
 
-Scientific analysis code: **Pengyang Zhang**, *HailNet-A\* R2.2: Target-level force identifiability and interval inversion*, version 1.4.0 (formal release in draft). Pengyang Zhang’s author-provided ORCID is [0000-0001-9451-8764](https://orcid.org/0000-0001-9451-8764). Use [CITATION.cff](CITATION.cff) for software citation.
+Scientific analysis code: **Pengyang Zhang**, *HailNet-A\* R2.2: Target-level force identifiability and interval inversion*, version 1.4.0, released on 5 December 2026 and archived on Zenodo. Cite the versioned record using [doi:10.5281/zenodo.24860983](https://doi.org/10.5281/zenodo.24860983); the [Concept DOI](https://doi.org/10.5281/zenodo.24860982) resolves to the evolving record. Pengyang Zhang’s author-provided ORCID is [0000-0001-9451-8764](https://orcid.org/0000-0001-9451-8764). Use [CITATION.cff](CITATION.cff) for software citation.
 
 Associated manuscript: Pengyang Zhang, Shunli Wang and Juan Zhang, *Multistate member-force identifiability and measurement design under unknown boundary actions: A tensegrity simplex study*. This candidate corresponds to main manuscript DRAFT07-R4 and Supporting Information DRAFT03. See [Citation](docs/CITATION.md) for the distinction between software, manuscript and original-data citations.
 
@@ -123,4 +123,4 @@ The three scientific programs and four necessary supporting programs enumerated 
 
 The 16 core result files and two result-table maps have a separate **CC BY-SA 4.0** [data notice](LICENSES/DATA_LICENSE_NOTICE.md), preserving the UCLouvain V2 dataset attribution, DOI and documented transformations. MIT is not applied to these data files, and CC BY-SA is not applied to the source code by that notice.
 
-Zenodo automatic archiving metadata are supplied in [`.zenodo.json`](.zenodo.json), using the final manuscript creator order and affiliations. That archive creator list is separate from original scientific-code authorship. The release remains a draft pending final approval; no paper or software DOI is asserted before assignment.
+Zenodo automatic archiving metadata are supplied in [`.zenodo.json`](.zenodo.json), using the final manuscript creator order and affiliations. That archive creator list is separate from original scientific-code authorship. The GitHub [v1.4.0 Release](https://github.com/colbyamiee31-boop/hailnet-a-r2.2/releases/tag/v1.4.0) is published, and its Zenodo version record is public at [doi:10.5281/zenodo.24860983](https://doi.org/10.5281/zenodo.24860983). The associated manuscript has not yet been assigned a DOI.
