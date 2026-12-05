@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite this software when using its scientific analysis implementation."
+type: software
+title: "HailNet-A* R2.2: Target-level force identifiability and interval inversion"
+version: "1.4.0-rc.5"
+authors:
+  - family-names: Zhang
+    given-names: Pengyang
+abstract: >-
+  Scientific implementation and archived results for target-level member-force
+  identifiability and interval inversion in a six-node tensegrity simplex,
+  combining multistate equilibrium, SVD null-space analysis and HiGHS linear programming.
+keywords:
+  - tensegrity
+  - structural identifiability
+  - interval inversion
+  - singular value decomposition
+  - linear programming
+repository-code: "https://github.com/colbyamiee31-boop/hailnet-a-r2.2"

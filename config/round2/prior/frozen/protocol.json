@@ -1,0 +1,52 @@
+{
+  "study": "HailNetA_PAPER_READY_2026 first batch",
+  "target_N": [
+    "CB2",
+    "CT2",
+    "CV2"
+  ],
+  "shared_force_inputs": [
+    "CT1",
+    "CV1"
+  ],
+  "sensor_design_equal_budget": [
+    [
+      "CT1",
+      "CV1"
+    ],
+    [
+      "CT1",
+      "CB3"
+    ],
+    [
+      "CV1",
+      "CB3"
+    ]
+  ],
+  "nominal_preload_envelope_fraction": 0.05,
+  "geometry_accuracy_m": 0.001,
+  "balance_floor_N": 2,
+  "noise_multiplier": 3,
+  "target_halfwidth_N": 50,
+  "rank_rcond": 1e-9,
+  "estimated_support_dofs": [
+    1
+  ],
+  "new_series": "CV3 unilateral shortening, all authors-endorsed windows with matched force and coordinate records; no extra external load, no target labels before lock",
+  "primary_metric": "per sequence and target planned/scored/accepted plus common-score MAE. No pooled i.i.d. tests.",
+  "old_series": "frozen low/high/CT3 all 29 original holdout stages, retrospective reanalysis",
+  "intervals": "conditional set-membership, not confidence intervals. Same scaling and nuisance for all models except ablation",
+  "methods": [
+    "FIXED_LS",
+    "FREE_POINT",
+    "FREE_PROJECTED",
+    "FREE_WIDTH"
+  ],
+  "sensitivity": {
+    "equilibrium_multiplier": 2,
+    "gate_halfwidth_N": 50,
+    "note": "Once, fixed before labels; no refitting scales to target error."
+  },
+  "new_series_md5_of_public_archive": "84d1425812910bdaedba01fa8089af1f",
+  "external_alternative": "TenSens official HDF5. Go only if a reference exists independent of candidate sensor channels, distinguishing internal-force vs external-load endpoint."
+}

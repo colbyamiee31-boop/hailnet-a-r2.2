@@ -1,0 +1,38 @@
+{
+  "archived_platform": {
+    "BOUNDED": 44
+  },
+  "new_platform": {
+    "BOUNDED": 44
+  },
+  "archived_witnesses": 44,
+  "new_witnesses": 44,
+  "archived_gate": {
+    "TARGET_NULLSPACE": 44,
+    "BOUNDED_TOO_WIDE": 88
+  },
+  "new_gate": {
+    "TARGET_NULLSPACE": 44,
+    "BOUNDED_TOO_WIDE": 88
+  },
+  "intervals_contain_archived": 132,
+  "heldout_summary": {
+    "slice": "all_CT2_CV2",
+    "count": 88,
+    "archived_covered": 88,
+    "new_covered": 88,
+    "new_bounded": 88,
+    "archived_mean_halfwidth_N": 251.33625326368477,
+    "new_mean_halfwidth_N": 262.52975776962296,
+    "archived_min_halfwidth_N": 144.91373238376525,
+    "new_min_halfwidth_N": 153.2372598327629,
+    "archived_median_halfwidth_N": 203.28895016699607,
+    "new_median_halfwidth_N": 218.13579977880875,
+    "archived_max_halfwidth_N": 926.1233702453919,
+    "new_max_halfwidth_N": 926.8577067701995
+  },
+  "max_heldout_halfwidth_increase_N": 18.192474474873194,
+  "max_full_witness_operator_diff_N": 4.547473508864641e-13,
+  "numpy": "2.4.6",
+  "scipy": "1.17.1"
+}

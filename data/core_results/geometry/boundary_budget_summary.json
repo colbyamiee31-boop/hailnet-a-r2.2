@@ -1,0 +1,9 @@
+{
+  "heldout_stages": 44,
+  "max_witness_observation_difference": 9.547918011776346e-15,
+  "max_same_offset_halfwidth_N": 1.9399913220308207e-05,
+  "max_25N_independent_halfwidth_N": 50.00001341832956,
+  "max_25N_drift_halfwidth_N": 25.000029099869835,
+  "e_y_min": 0.999999612001886,
+  "pressure": "50 N reference offset and 0–50 N drift budgets are hypothetical; no field or confidence interpretation."
+}

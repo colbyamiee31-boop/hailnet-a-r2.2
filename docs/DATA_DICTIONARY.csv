@@ -1,0 +1,189 @@
+file,field,meaning,unit_or_type,definition_basis
+data/core_results/geometry/boundary_budget_summary.json,heldout_stages,heldout stages,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/boundary_budget_summary.json,max_witness_observation_difference,Legacy boundary-workflow witness maximum; not the primary V3.1 44-witness record,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/boundary_budget_summary.json,max_same_offset_halfwidth_N,max same offset halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/boundary_budget_summary.json,max_25N_independent_halfwidth_N,max 25N independent halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/boundary_budget_summary.json,max_25N_drift_halfwidth_N,max 25N drift halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/boundary_budget_summary.json,e_y_min,e y min,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/boundary_budget_summary.json,pressure,pressure,text,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/geometry/conditional_boundary_budget.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/geometry/conditional_boundary_budget.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/geometry/conditional_boundary_budget.csv,rho_N,Hypothetical guide-action bound or drift bound for the stated budget scenario,N,archived CSV field and producer implementation
+data/core_results/geometry/conditional_boundary_budget.csv,rho_0_for_paired_N,Hypothetical reference-state guide-action bound used in the paired-drift budget,N,archived CSV field and producer implementation
+data/core_results/geometry/conditional_boundary_budget.csv,hp_independent_both_N,Conditional increment half-width from independent guide bounds: rho*(1/abs(e_t)+1/abs(e_0)),N,archived CSV field and producer implementation
+data/core_results/geometry/conditional_boundary_budget.csv,hp_paired_with_drift_N,Conditional half-width with paired drift: rho_0*abs(1/e_t-1/e_0)+rho/abs(e_t),N,archived CSV field and producer implementation
+data/core_results/geometry/conditional_boundary_budget.csv,qualifier,Scope of the hypothetical boundary-only calculation; other errors treated as exact,text,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,role,reference or nonreference configuration,category,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,e_y,Signed Y component of the CB2 direction vector,dimensionless,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,non_0Y_CB2_column_max,Largest absolute CB2 equilibrium coefficient outside the 0Y row,dimensionless,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,operator_null_inf,Infinity norm of the operator applied to the archived unit-CB2 null direction,dimensionless coefficient residual,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,CT1_null_component,CT1 component of the specified null direction,dimensionless,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,CV1_null_component,CV1 component of the specified null direction,dimensionless,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,CB3_null_component,CB3 component of the specified null direction,dimensionless,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,guide_action_null_component,Guide-action component of the unit-CB2 null direction,dimensionless,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,rank,Numerical rank of the corresponding operator; joint records use row-scaled operator,count,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,target_null_projection,CB2 target projection norm for the archived single-state operator,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,CB3_augmented_target_projection,CB2 target projection norm after adding the archived CB3 observation row,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,direct_guide_augmented_rank,Rank after adding a complete signed guide-action observation to the single-state operator,count,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,direct_guide_target_projection,CB2 target projection norm after the signed guide observation is added,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/geometry/geometry_null_direction_48.csv,status,"Original solver/diagnostic status; interpret BOUNDED, INFEASIBLE, UNBOUNDED, LP_FAILED or the archived diagnostic label in context",category,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,source_csv_row,"Physical source CSV row, counting the header as row 1",integer row,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,target,"Force-increment target: CB2, CT2 or CV2",identifier,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,M2_null_proj,Null-space projection norm of the unnormalized M2 increment target,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,M2_class,"Archived reporting class for M2: TARGET_NULLSPACE, BOUNDED_TOO_WIDE or applicable solver/reporting label",category,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,M2_delta_low_N,M2 target force increment interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,M2_delta_high_N,M2 target force increment interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,M2_halfwidth_N,M2 target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,true_Result_Forces_delta_N,Workbook Result_Forces target value minus its sequence reference value,N,archived CSV field and producer implementation
+data/core_results/heldout/heldout_intervals_88.csv,true_delta_inside_M2_interval,Archived Boolean: workbook force increment lies inside its M2 LP interval,Boolean,archived CSV field and producer implementation
+data/core_results/postprocessing/halfwidth_threshold_summary.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/postprocessing/halfwidth_threshold_summary.csv,halfwidth_threshold_N,"Illustrative half-width threshold, applied with <= at full precision",N,archived CSV field and producer implementation
+data/core_results/postprocessing/halfwidth_threshold_summary.csv,total,Number of held-out target records in the sequence or pooled slice,count,archived CSV field and producer implementation
+data/core_results/postprocessing/halfwidth_threshold_summary.csv,meet_halfwidth,Number with archived half-width <= the stated threshold,count,archived CSV field and producer implementation
+data/core_results/postprocessing/halfwidth_threshold_summary.csv,do_not_meet,Number with archived half-width > the stated threshold,count,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,reference_stage,"Reference platform: low/high/CT3=0, CV3=1",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,target,"Force-increment target: CB2, CT2 or CV2",identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_class,"Archived reporting class for archived: TARGET_NULLSPACE, BOUNDED_TOO_WIDE or applicable solver/reporting label",category,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,new_class,"Archived reporting class for new: TARGET_NULLSPACE, BOUNDED_TOO_WIDE or applicable solver/reporting label",category,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_low_N,archived baseline target force increment interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_high_N,archived baseline target force increment interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,new_low_N,2a_j sensitivity target force increment interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,new_high_N,2a_j sensitivity target force increment interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_halfwidth_N,archived baseline target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,new_halfwidth_N,2a_j sensitivity target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,truth_Result_Forces_delta_N,Workbook Result_Forces target value minus its sequence reference value,N,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_covered,Baseline inclusion flag for a target row; inclusion count in a summary slice,Boolean or count by file,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,new_covered,2a_j sensitivity inclusion flag for a target row; inclusion count in a summary slice,Boolean or count by file,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_interval_contained,Boolean: sensitivity interval contains the archived baseline interval,Boolean,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,archived_target_null_projection,Target null-space projection norm: archived denotes baseline or sensitivity,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/sensitivity/GATE_AND_INTERVAL_COMPARISON_132.csv,new_target_null_projection,Target null-space projection norm: new denotes baseline or sensitivity,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,slice,"Summary population label; sequence, target and all-target slices overlap",identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,count,Number of target records in the stated slice,count,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,archived_covered,Baseline inclusion flag for a target row; inclusion count in a summary slice,Boolean or count by file,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,new_covered,2a_j sensitivity inclusion flag for a target row; inclusion count in a summary slice,Boolean or count by file,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,new_bounded,Number of bounded targets in the sensitivity summary slice,count,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,archived_mean_halfwidth_N,archived baseline mean of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,new_mean_halfwidth_N,2a_j sensitivity mean of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,archived_min_halfwidth_N,archived baseline min of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,new_min_halfwidth_N,2a_j sensitivity min of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,archived_median_halfwidth_N,archived baseline median of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,new_median_halfwidth_N,2a_j sensitivity median of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,archived_max_halfwidth_N,archived baseline max of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/HELDOUT_COVERAGE_AND_WIDTH_SUMMARY.csv,new_max_halfwidth_N,2a_j sensitivity max of target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,reference_stage,"Reference platform: low/high/CT3=0, CV3=1",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,archived_status,"Original solver/diagnostic status; interpret BOUNDED, INFEASIBLE, UNBOUNDED, LP_FAILED or the archived diagnostic label in context",category,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,new_status,"Original solver/diagnostic status; interpret BOUNDED, INFEASIBLE, UNBOUNDED, LP_FAILED or the archived diagnostic label in context",category,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,new_CB2_absolute_low_N,2a_j sensitivity absolute CB2 force interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/sensitivity/PLATFORM_COMPARISON_44.csv,new_CB2_absolute_high_N,2a_j sensitivity absolute CB2 force interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,reference_stage,"Reference platform: low/high/CT3=0, CV3=1",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,channel,Observed force channel CT1 or CV1,identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,historical_sigma_N,Inherited channel working scale a_j (legacy field name sigma),N,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,old_delta_scale_N,Baseline cross-state sensor working scale sqrt(2) a_j,N,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,new_delta_scale_N,Sensitivity cross-state sensor working scale 2 a_j,N,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,multiplier,Unchanged residual-band multiplier k,dimensionless,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,width_gate_N,Illustrative target half-width reporting criterion,N,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,balance_rows_unchanged,Boolean: equilibrium row definitions/scales retained in the sensitivity scenario,Boolean,archived CSV field and producer implementation
+data/core_results/sensitivity/SCALE_ISOLATION_CHECK.csv,sensor_rows_per_channel,Number of non-reference increment-observation rows for this channel,count,archived CSV field and producer implementation
+data/core_results/sensitivity/SUMMARY.json,archived_platform.BOUNDED,archived platform / BOUNDED,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,new_platform.BOUNDED,new platform / BOUNDED,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,archived_witnesses,archived witnesses,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,new_witnesses,new witnesses,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,archived_gate.TARGET_NULLSPACE,archived gate / TARGET NULLSPACE,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,archived_gate.BOUNDED_TOO_WIDE,archived gate / BOUNDED TOO WIDE,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,new_gate.TARGET_NULLSPACE,new gate / TARGET NULLSPACE,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,new_gate.BOUNDED_TOO_WIDE,new gate / BOUNDED TOO WIDE,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,intervals_contain_archived,intervals contain archived,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.slice,heldout summary / slice,text,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.count,heldout summary / count,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.archived_covered,heldout summary / archived covered,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.new_covered,heldout summary / new covered,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.new_bounded,heldout summary / new bounded,count or dimensionless diagnostic,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.archived_mean_halfwidth_N,heldout summary / archived mean halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.new_mean_halfwidth_N,heldout summary / new mean halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.archived_min_halfwidth_N,heldout summary / archived min halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.new_min_halfwidth_N,heldout summary / new min halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.archived_median_halfwidth_N,heldout summary / archived median halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.new_median_halfwidth_N,heldout summary / new median halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.archived_max_halfwidth_N,heldout summary / archived max halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,heldout_summary.new_max_halfwidth_N,heldout summary / new max halfwidth N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,max_heldout_halfwidth_increase_N,max heldout halfwidth increase N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,max_full_witness_operator_diff_N,max full witness operator diff N,N,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,numpy,numpy,text,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/SUMMARY.json,scipy,scipy,text,archived aggregate key; see RESULT_INDEX provenance
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,reference_stage,"Reference platform: low/high/CT3=0, CV3=1",integer ID,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,archived_witness_pass,Archived Boolean: witness construction passes the original feasibility and operator checks,Boolean,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,new_witness_pass,Archived Boolean: witness construction passes the original feasibility and operator checks,Boolean,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,CB2_increment_difference_N,CB2 increment difference between the sensitivity witness pair,N,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,sensor_operator_diff_N,Largest sensor-observation difference between the witness pair,N,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,full_operator_diff_N,Largest full-operator difference between the witness pair,N,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,max_balance_scaled,"Largest equilibrium-row residual across both witnesses, divided by working scale",dimensionless,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,max_sensor_scaled,"Largest sensor-row residual across both witnesses, divided by working scale",dimensionless,archived CSV field and producer implementation
+data/core_results/sensitivity/WITNESS_COMPARISON_44.csv,max_bound_excess_N,"Largest member-force bound violation across the witness pair, clipped below at zero",N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,target,"Force-increment target: CB2, CT2 or CV2",identifier,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M2_null_proj,Null-space projection norm of the unnormalized M2 increment target,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M2_class,"Archived reporting class for M2: TARGET_NULLSPACE, BOUNDED_TOO_WIDE or applicable solver/reporting label",category,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M2_delta_low_N,M2 target force increment interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M2_delta_high_N,M2 target force increment interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M2_halfwidth_N,M2 target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M3_class,"Archived reporting class for M3: TARGET_NULLSPACE, BOUNDED_TOO_WIDE or applicable solver/reporting label",category,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,M3_halfwidth_N,historical nominal-envelope M3 target force increment interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,true_Result_Forces_delta_N,Workbook Result_Forces target value minus its sequence reference value,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_132_gate_verification.csv,true_delta_inside_M2_interval,Archived Boolean: workbook force increment lies inside its M2 LP interval,Boolean,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,M2_witness_pass,Archived Boolean: witness construction passes the original feasibility and operator checks,Boolean,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,CB2_shift_N,CB2 force difference between the two constructive witness solutions,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,max_obs_op_diff_N,Largest observed-operator difference between the two witness solutions,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,minus_max_bal_N,Largest absolute equilibrium residual of the minus witness,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,minus_max_bal_sigma,Largest equilibrium residual of the minus witness divided by working scale,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,minus_max_sens_sigma,Largest sensor residual of the minus witness divided by working scale,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,minus_max_bnd_excess_N,"Largest bound violation of the minus witness, clipped below at zero",N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,plus_max_bal_N,Largest absolute equilibrium residual of the plus witness,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,plus_max_bal_sigma,Largest equilibrium residual of the plus witness divided by working scale,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,plus_max_sens_sigma,Largest sensor residual of the plus witness divided by working scale,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/indep_44_witnesses_verification.csv,plus_max_bnd_excess_N,"Largest bound violation of the plus witness, clipped below at zero",N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,stage,"Platform identifier from the workbook, not a row number",integer ID,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,role,reference or nonreference configuration,category,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,M1_status,"Original solver/diagnostic status; interpret BOUNDED, INFEASIBLE, UNBOUNDED, LP_FAILED or the archived diagnostic label in context",category,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,M2_status,"Original solver/diagnostic status; interpret BOUNDED, INFEASIBLE, UNBOUNDED, LP_FAILED or the archived diagnostic label in context",category,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,M1_ds_vs_ipm_diff_N,Maximum M1 endpoint difference between HiGHS dual simplex and interior point,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,M1_mid_max_bal_N,Largest absolute equilibrium-row residual at the M1 interval-endpoint midpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,M1_mid_max_bal_sigma,Largest M1 midpoint equilibrium residual divided by its working scale,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/indep_48_balance_residuals.csv,M1_mid_max_sens_sigma,Largest M1 midpoint sensor-row residual divided by its working scale,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,subset,Nested Low state-subset label used by the original entry point,identifier,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,n_states,Number of jointly organized states,count,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,n_vars,Number of joint unknowns (13 per state),count,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,member,Named member; CT/CV/CB cable or S strut,identifier,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,rank,Numerical rank of the corresponding operator; joint records use row-scaled operator,count,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,sigma_min,Smallest retained singular value of the row-scaled operator,1/N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,cond_num,Largest singular value divided by smallest retained singular value,dimensionless,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,null_proj,Norm of the unnormalized target coefficient vector projected onto the numerical null space,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,F0_low_N,M2 absolute reference-state force interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,F0_high_N,M2 absolute reference-state force interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_identifiability_growth_low.csv,F0_halfwidth_N,M2 absolute reference-state force interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,sequence,"Sequence identifier: low, high, CT3 or CV3; ALL denotes the pooled held-out set",identifier,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,ref_stage,"Reference platform: low/high/CT3=0, CV3=1",integer ID,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,member,Named member; CT/CV/CB cable or S strut,identifier,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,member_type,Cable/strut type under the force sign convention,category,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,rank,Numerical rank of the corresponding operator; joint records use row-scaled operator,count,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,total_vars,Number of joint unknowns (13 per state),count,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,null_proj,Norm of the unnormalized target coefficient vector projected onto the numerical null space,dimensionless coefficient norm,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,status,"Original solver/diagnostic status; interpret BOUNDED, INFEASIBLE, UNBOUNDED, LP_FAILED or the archived diagnostic label in context",category,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,low_N,M2 absolute reference-state force interval lower endpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,high_N,M2 absolute reference-state force interval upper endpoint,N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,halfwidth_N,M2 absolute reference-state force interval half-width (upper-lower)/2,N,archived CSV field and producer implementation
+data/core_results/V3_1/m2_initial_prestress_feasibility.csv,physically_valid_sign,Archived Boolean: absolute projected interval respects cable tension / strut compression,Boolean,archived CSV field and producer implementation

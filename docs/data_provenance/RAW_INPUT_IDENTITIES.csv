@@ -1,0 +1,5 @@
+filename,sha256,distribution_status,source_doi
+Asymmetric_CT3_official.xlsm,9497589c57976b2e9e1ded92312309fea761c1f4cea973aa6a0922b2867377d3,External input; obtain from the official dataset,10.14428/DVN/CDLVFV
+CV3_official.xlsm,edfa5bb55bed2e549ed48787f480fe594ae8b303164c4eb981c0e06bc44526e1,External input; obtain from the official dataset,10.14428/DVN/CDLVFV
+SimplexResults_20210602_Lvl 8.5kN + ExtLoad0.80.xlsm,216b0badb2d869eded12ff240ffbb727146fe399f482b48098336a15b2839f30,External input; obtain from the official dataset,10.14428/DVN/CDLVFV
+SimplexResults_20210608_Lvl 1.5kN + ExtLoad2.1.xlsm,d809298de05818ad34913425aac56d2184ad0ecd5b484560523026e497995f25,External input; obtain from the official dataset,10.14428/DVN/CDLVFV

@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Pengyang Zhang
+
+Scope of this license
+
+This MIT License applies only to the following seven project source files
+(the "Licensed Software"):
+
+- src/indep_mechanics.py
+- src/run_stage1_and_stage2.py
+- src/run_sensor_scale_once.py
+- src/output_safety.py
+- scripts/postprocess_common.py
+- scripts/build_conditional_boundary_budget.py
+- scripts/summarize_halfwidth_thresholds.py
+
+The project author has authorized distribution and reuse of all seven files
+under this license. Authorship and AI-assisted preparation contributions are
+described separately in AUTHORS.md; this grant does not reassign authorship.
+
+This license does not apply to data or result tables, third-party experimental
+datasets, configuration files or other documentation. The enumerated research
+result materials have separate CC BY-SA 4.0 terms in LICENSES/DATA_LICENSE_NOTICE.md.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of the Licensed Software, to deal in the Licensed Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Licensed Software, and to
+permit persons to whom the Licensed Software is furnished to do so, subject
+to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Licensed Software.
+
+THE LICENSED SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE LICENSED SOFTWARE
+OR THE USE OR OTHER DEALINGS IN THE LICENSED SOFTWARE.

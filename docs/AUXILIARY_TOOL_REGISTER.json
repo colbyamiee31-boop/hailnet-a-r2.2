@@ -1,0 +1,71 @@
+[
+  {
+    "file": "src/output_safety.py",
+    "sha256": "5c81407c691957f0ef5a78008be303fd5c83c4ea33ee0d258b2459352ab02672",
+    "classification": "core_runtime_dependency",
+    "public_candidate_action": "retain: necessary calculation entry or direct/indirect dependency",
+    "necessity": "Both scientific entry points import and call reserve_new_output; removing it breaks their imports and output reservation.",
+    "callers": [
+      "src/run_sensor_scale_once.py",
+      "src/run_stage1_and_stage2.py",
+      "scripts/postprocess_common.py"
+    ],
+    "contribution": "No scientific arithmetic; output-path reservation",
+    "origin": "V1.3 src/output_safety.py; archive declares NEW relative to V1.2; V1.4 changes only documented path expressions where applicable",
+    "verified_attribution": "First archived as a V1.3 preparation utility. Existing records establish purpose and lineage, not an individually signed human-authorship or rights-holder declaration.",
+    "individual_human_author": "not established in retained records",
+    "license_status": "MIT: explicitly approved by the project author on 2026-12-05; included in the seven-file root license scope",
+    "license_recommendation": "Decision complete: MIT, as enumerated in LICENSE",
+    "license_authorization": "Author-approved publication decision; does not invent or reassign individual contribution attribution"
+  },
+  {
+    "file": "scripts/postprocess_common.py",
+    "sha256": "892b22b89a545d2b6a8daad4030879b8ac365fbcf0dba1631c527fdbbec64e4d",
+    "classification": "runtime_assistance",
+    "public_candidate_action": "retain: necessary calculation entry or direct/indirect dependency",
+    "necessity": "Direct dependency imported by both retained result-calculation entries; in turn imports output_safety.",
+    "callers": [
+      "scripts/build_conditional_boundary_budget.py",
+      "scripts/export_reference_table_s5.py",
+      "scripts/extract_heldout_intervals.py",
+      "scripts/summarize_halfwidth_thresholds.py"
+    ],
+    "contribution": "Shared file-only I/O and output reservation",
+    "origin": "V1.3 scripts/postprocess_common.py; archive declares NEW relative to V1.2; V1.4 changes only documented path expressions where applicable",
+    "verified_attribution": "First archived as a V1.3 preparation utility. Existing records establish purpose and lineage, not an individually signed human-authorship or rights-holder declaration.",
+    "individual_human_author": "not established in retained records",
+    "license_status": "MIT: explicitly approved by the project author on 2026-12-05; included in the seven-file root license scope",
+    "license_recommendation": "Decision complete: MIT, as enumerated in LICENSE",
+    "license_authorization": "Author-approved publication decision; does not invent or reassign individual contribution attribution"
+  },
+  {
+    "file": "scripts/build_conditional_boundary_budget.py",
+    "sha256": "8f7aad877ad46b94bd55f082c7ab41e400c71682543b981a4870e49d6934ada1",
+    "classification": "runtime_assistance",
+    "public_candidate_action": "retain: necessary calculation entry or direct/indirect dependency",
+    "necessity": "Calculation entry for the 176-row conditional guide-budget result supporting Main Table 4; not merely an archival copier.",
+    "callers": [],
+    "contribution": "Independent formula postprocessor using archived geometry and configured hypothetical guide bounds",
+    "origin": "V1.3 scripts/build_conditional_boundary_budget.py; archive declares NEW relative to V1.2; V1.4 changes only documented path expressions where applicable",
+    "verified_attribution": "First archived as a V1.3 preparation utility. Existing records establish purpose and lineage, not an individually signed human-authorship or rights-holder declaration.",
+    "individual_human_author": "not established in retained records",
+    "license_status": "MIT: explicitly approved by the project author on 2026-12-05; included in the seven-file root license scope",
+    "license_recommendation": "Decision complete: MIT, as enumerated in LICENSE",
+    "license_authorization": "Author-approved publication decision; does not invent or reassign individual contribution attribution"
+  },
+  {
+    "file": "scripts/summarize_halfwidth_thresholds.py",
+    "sha256": "a3ec333fbbfcccf7190440877b3d52d5414aba8139952cb210746c4768aa1e2d",
+    "classification": "runtime_assistance",
+    "public_candidate_action": "retain: necessary calculation entry or direct/indirect dependency",
+    "necessity": "Calculation entry for the 25-row half-width-threshold statistics supporting SI Table S6.",
+    "callers": [],
+    "contribution": "Counts archived CT2/CV2 half-widths at five thresholds",
+    "origin": "V1.3 scripts/summarize_halfwidth_thresholds.py; archive declares NEW relative to V1.2; V1.4 changes only documented path expressions where applicable",
+    "verified_attribution": "First archived as a V1.3 preparation utility. Existing records establish purpose and lineage, not an individually signed human-authorship or rights-holder declaration.",
+    "individual_human_author": "not established in retained records",
+    "license_status": "MIT: explicitly approved by the project author on 2026-12-05; included in the seven-file root license scope",
+    "license_recommendation": "Decision complete: MIT, as enumerated in LICENSE",
+    "license_authorization": "Author-approved publication decision; does not invent or reassign individual contribution attribution"
+  }
+]

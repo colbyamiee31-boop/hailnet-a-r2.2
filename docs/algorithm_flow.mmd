@@ -1,0 +1,19 @@
+flowchart TD
+  W[Four official experimental workbooks] --> R[read_raw_sequence_from_excel]
+  C[Frozen protocol and sensor scales] --> R
+  R --> E[assemble_equilibrium_matrix / assemble_external_load]
+  E --> M1[build_single_state_system / exact_inc]
+  E --> M2[build_joint_system: latent reference and independent guide actions]
+  M1 --> LP[solve_lp_interval: HiGHS]
+  M2 --> SVD[svd_rank_and_null: target null-space projection]
+  M2 --> LP
+  SVD --> G[Target identifiability and reporting classification]
+  LP --> G
+  LP --> F[Witness diagnostics and increment / reference intervals]
+  G --> F
+  F --> A[Frozen baseline CSV archive]
+  M2 --> SS[run_sensor_scale_once: same joint model, changed sensor scale]
+  SS --> SA[Frozen sensitivity archive]
+  A --> T[Threshold-statistics calculation]
+  GD[Archived 48 geometry diagnostics] --> B[Conditional boundary budget postprocessor]
+  C --> B

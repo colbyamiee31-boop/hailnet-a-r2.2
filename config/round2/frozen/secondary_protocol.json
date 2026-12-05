@@ -1,0 +1,47 @@
+{
+  "scope": "Secondary paired reanalysis of previously scored public holdouts, no new empirical holdout or refitting. Phase allocations frozen before this analysis.",
+  "frozen_parent_sha256": "aabd5343be9d1f7f859782154159fd14eaeece5f5a7a16448764e975985cbfc1",
+  "coverage_fraction": [
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "quota": "ceiling(fraction*scheduled) within each sequence-target (UCL) or prestress (TenSens). All integer k additionally saved to trace risk/coverage. Ineligible quota is UNAVAILABLE, never padded. Ties ascending locked stage key.",
+  "ucl_primary": [
+    "WIDTH_MID",
+    "RESIDUAL_FIXED",
+    "RESIDUAL_FREE",
+    "RESIDUAL_MID",
+    "WIDTH_FIXED",
+    "COPY_SAME_WIDTH_MASK"
+  ],
+  "ucl_gate_ablation": "WIDTH_MID and RESIDUAL_MID share exact projected midpoint and the same observable finite candidate pool. WIDTH_FIXED and RESIDUAL_FIXED share the fixed point but sort using different signals and pools. Equal k and identical-mask views are both reported.",
+  "ucl_diagnostic_rank_eligibility": "The two unconstrained residual rankings may use finite converged point fits above the inherited RMS gate, strictly diagnostic; preserve fixed .pass and 50 N operational policies in separate results. Never call above-gate diagnostics reports.",
+  "ucl_width_N": 50,
+  "ucl_error_event_N": 50,
+  "ucl_stress": "Use archived FREE_WIDTH_2E for same threshold status changes and a separate exploratory ranking; no recalibration.",
+  "ten_primary": [
+    "WIDTH_PHYSICS",
+    "WIDTH_AFFINE",
+    "LEVERAGE_AFFINE",
+    "LEVERAGE_PHYSICS"
+  ],
+  "ten_threshold_mN_design": 3,
+  "ten_error_event_mN_secondary": 0.5,
+  "ten_show_relative_error": true,
+  "ten_leverage": "abs(phase - mean phase from solely the original 34 calibration rows); ordered identically to affine slope+intercept estimation leverage. Width and leverage point swap controls.",
+  "gate_comparison": "Risk MAE, RMSE, bias, max, >declared error, useful cases per scheduled, median error, and no-coverage if k=0. Roles and 4 target blocks are not iid replicates. No model-specific threshold chosen using scored error.",
+  "boundary_certificate": {
+    "geometry": "All 44 archived optical stages, using stage 0 or first admitted reference",
+    "target_shift_N": 40,
+    "rho_reference_N": 50,
+    "rho_scenarios_N": [
+      0,
+      10,
+      25,
+      50
+    ],
+    "scope": "Algebraic budget, unknown remainder and equilibrium rows held known; input tolerance not fit; never apply as physical boundary law."
+  }
+}

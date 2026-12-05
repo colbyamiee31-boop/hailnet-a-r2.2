@@ -1,0 +1,16 @@
+{
+  "scientific_dependency_pins": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "openpyxl": "3.1.5"
+  },
+  "archived_sensitivity_versions": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1"
+  },
+  "historical_python_patch": null,
+  "historical_BLAS_build": null,
+  "historical_HiGHS_build": null,
+  "complete_environment_lock_available": false,
+  "file_only_tools_minimum_python": "3.11"
+}
